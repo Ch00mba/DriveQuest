@@ -1,0 +1,12 @@
+# Visual Studio temporary files
+.vs/
+out/
+x64/
+Debug/
+Release/
+build/
+*.user
+
+# CMake caches
+CMakeCache.txt
+CMakeFiles/
